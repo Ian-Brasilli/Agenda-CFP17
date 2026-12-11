@@ -1,8 +1,6 @@
--- 1. Crear la base de datos (opcional si ya la tienes)
 CREATE DATABASE IF NOT EXISTS agenda_db;
 USE agenda_db;
 
--- 2. Crear la tabla de contactos
 CREATE TABLE IF NOT EXISTS contactos (
     id INT AUTO_INCREMENT PRIMARY KEY,
     nombre VARCHAR(50) NOT NULL,
@@ -13,7 +11,6 @@ CREATE TABLE IF NOT EXISTS contactos (
     fecha_nacimiento DATE NOT NULL
 );
 
--- 3. Insertar datos de prueba
 INSERT INTO contactos (nombre, apellidos, telefono, email, direccion, fecha_nacimiento) VALUES
 ('Juan', 'García Pérez', '600111222', 'juan.garcia@email.com', 'Calle Mayor 12, Madrid', '1985-05-14'),
 ('María', 'López Fernández', '611222333', 'maria.lopez@email.com', 'Avenida Diagonal 45, Barcelona', '1990-08-22'),
